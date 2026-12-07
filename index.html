@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-palette="cobalt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padam Chhalotre — WordPress &amp; Shopify Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Padam Chhalotre — WordPress Developer with 7+ years of experience in custom themes, ACF, WooCommerce, Shopify, Elementor, Divi, Gutenberg, and performance/SEO optimization."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Skip to Content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Floating Glass Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Padam Chhalotre Home">
+        <span class="brand-mark">PC</span>
+        <span class="brand-text">
+          <span class="brand-name">Padam Chhalotre</span>
+          <span class="brand-role">WordPress Developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#work" class="nav-link">Portfolio</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Background</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="palette-picker" role="group" aria-label="Color palette">
+          <button type="button" class="palette-dot active" data-palette="cobalt" title="Cobalt Cyan" aria-label="Cobalt Cyan palette"></button>
+          <button type="button" class="palette-dot" data-palette="emerald" title="Emerald Jade" aria-label="Emerald Jade palette"></button>
+          <button type="button" class="palette-dot" data-palette="violet" title="Royal Violet" aria-label="Royal Violet palette"></button>
+          <button type="button" class="palette-dot" data-palette="coral" title="Sunset Coral" aria-label="Sunset Coral palette"></button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-ghost btn-sm" id="openResumeBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#expertise" class="mobile-link">Expertise</a>
+        <a href="#work" class="mobile-link">Portfolio</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#education" class="mobile-link">Background</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <div class="mobile-nav-actions">
+          <button type="button" class="btn btn-ghost" id="openResumeBtnMobile">View / Print Resume</button>
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>7+ Years Experience &bull; Indore, MP, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="serif-accent">Padam Chhalotre</span>.<br />
+            Senior <span class="gradient-text">WordPress &amp; Shopify</span> Developer.
+          </h1>
+
+          <p class="hero-summary">
+            I engineer fast, accessible, and SEO-driven websites—from zero-bloat
+            <strong>custom WordPress themes (ACF &amp; CPT)</strong> built without page builders
+            to conversion-ready <strong>WooCommerce</strong>, <strong>Shopify</strong>,
+            Elementor, Divi, Gutenberg, and Avada builds.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary btn-lg">
+              <span>Explore Live Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-ghost btn-lg" id="heroResumeBtn">
+              <span>View Full Biodata / CV</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics" aria-label="Career highlights">
+            <div class="metric-item">
+              <span class="metric-value">7+ Yrs</span>
+              <span class="metric-label">WordPress Experience</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">16+</span>
+              <span class="metric-label">Live Client Websites</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">B.E.</span>
+              <span class="metric-label">Computer Science</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Architecture Card -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="spotlight-card architecture-card" id="heroSpotlightCard">
+            <div class="card-top-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono-label">custom-theme / architecture.php</span>
+              <span class="badge-gold">Zero Page Builder</span>
+            </div>
+
+            <div class="code-preview" aria-label="WordPress custom architecture overview">
+              <pre><code><span class="c-muted">// Padam Chhalotre — Production Stack</span>
+<span class="c-keyword">register_post_type</span>(<span class="c-string">'client_project'</span>, [
+  <span class="c-key">'architecture'</span>  =&gt; <span class="c-string">'Custom Theme + ACF'</span>,
+  <span class="c-key">'ecommerce'</span>     =&gt; [<span class="c-string">'WooCommerce'</span>, <span class="c-string">'Shopify'</span>],
+  <span class="c-key">'design_to_wp'</span>  =&gt; [<span class="c-string">'Figma'</span>, <span class="c-string">'XD'</span>, <span class="c-string">'AI'</span>, <span class="c-string">'PDF'</span>],
+  <span class="c-key">'page_builders'</span> =&gt; [<span class="c-string">'Elementor'</span>, <span class="c-string">'Divi'</span>, <span class="c-string">'Gutenberg'</span>, <span class="c-string">'Avada'</span>],
+  <span class="c-key">'standards'</span>     =&gt; [<span class="c-string">'Speed'</span>, <span class="c-string">'SEO'</span>, <span class="c-string">'WCAG A11y'</span>],
+]);</code></pre>
+            </div>
+
+            <div class="card-pillars">
+              <div class="pillar-chip">
+                <span class="pillar-icon" aria-hidden="true">&#9670;</span>
+                <div>
+                  <strong>Custom CPT &amp; ACF</strong>
+                  <span>Clean dynamic schemas</span>
+                </div>
+              </div>
+              <div class="pillar-chip">
+                <span class="pillar-icon" aria-hidden="true">&#9670;</span>
+                <div>
+                  <strong>Design to Code</strong>
+                  <span>Pixel-accurate builds</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="quick-contact-strip">
+              <a href="mailto:padamchhalotre@gmail.com" class="quick-contact-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>padamchhalotre@gmail.com</span>
+              </a>
+              <a href="tel:+917828517612" class="quick-contact-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+91 78285 17612</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Expertise Bento Section -->
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / Technical Capabilities</span>
+          <h2 class="section-title">Built for speed, clarity, and <span class="serif-accent">long-term scale</span></h2>
+          <p class="section-subtitle">
+            Combining bespoke WordPress engineering with modern frontend craftsmanship and reliable eCommerce architecture.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide spotlight-card reveal">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Custom WordPress Themes &amp; Dynamic Architecture</h3>
+            <p>
+              Full-stack theme development without heavy page builders—registering Custom Post Types (CPT) and
+              linking structured data via Advanced Custom Fields (ACF) for fast, maintainable client dashboards.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Custom Themes</span>
+              <span class="tag">Register CPT</span>
+              <span class="tag">ACF / Custom Fields</span>
+              <span class="tag">Plugin Customization</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card reveal" data-delay="80">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </div>
+            <h3>WooCommerce &amp; Shopify</h3>
+            <p>
+              End-to-end eCommerce store builds including custom storefront layouts, product catalog setup, and secure payment gateway integrations.
+            </p>
+            <div class="tag-row">
+              <span class="tag">WooCommerce</span>
+              <span class="tag">Shopify</span>
+              <span class="tag">Payment Gateways</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card reveal" data-delay="120">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18M9 21V9"></path>
+              </svg>
+            </div>
+            <h3>Modern Page Builders</h3>
+            <p>
+              Flexible, client-editable layouts crafted in Elementor, Divi, Gutenberg, and Avada when rapid visual iteration is needed.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Elementor</span>
+              <span class="tag">Divi</span>
+              <span class="tag">Gutenberg</span>
+              <span class="tag">Avada</span>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card reveal" data-delay="160">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+              </svg>
+            </div>
+            <h3>Design-to-WordPress &amp; Shopify</h3>
+            <p>
+              Translating static Figma, Adobe XD, Adobe Illustrator, and PDF mockups into responsive, pixel-faithful websites.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Figma</span>
+              <span class="tag">Adobe XD</span>
+              <span class="tag">Illustrator</span>
+              <span class="tag">PDF to WP / Shopify</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-wide spotlight-card reveal" data-delay="200">
+            <div class="bento-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3>Frontend Engineering, Performance &amp; Accessibility</h3>
+            <p>
+              Clean HTML5, CSS3, Bootstrap, JavaScript, and jQuery paired with speed tuning, technical SEO, cross-browser QA, accessibility standards, and ongoing CMS maintenance &amp; backups.
+            </p>
+            <div class="tag-row">
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">JavaScript &amp; jQuery</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Performance &amp; SEO</span>
+              <span class="tag">Accessibility</span>
+              <span class="tag">Testing &amp; Debugging</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Portfolio Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-kicker">02 / Selected Work</span>
+            <h2 class="section-title">Live Websites &amp; <span class="serif-accent">Production Builds</span></h2>
+            <p class="section-subtitle">
+              Featuring fully dynamic custom-theme projects (built without page builders using ACF &amp; WooCommerce) alongside 13 additional live client sites.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter portfolio websites">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              All <span class="count-pill">16</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="featured" role="tab" aria-selected="false">
+              Custom Theme / ACF <span class="count-pill">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="client" role="tab" aria-selected="false">
+              Client Sites <span class="count-pill">13</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Featured Custom Projects (No Page Builder) -->
+        <div class="featured-group" id="featuredGroup">
+          <div class="group-label reveal">
+            <span class="dot-gold" aria-hidden="true"></span>
+            <span>Featured Dynamic Projects — Custom Themes, ACF &amp; WooCommerce (Zero Page Builders)</span>
+          </div>
+
+          <div class="featured-grid">
+            <article class="project-card spotlight-card reveal" data-category="featured">
+              <div class="browser-preview preview-tobylex" aria-hidden="true">
+                <div class="preview-chrome">
+                  <span></span><span></span><span></span>
+                  <small>tobylex.net</small>
+                </div>
+                <div class="preview-canvas">
+                  <div class="mock-nav"></div>
+                  <div class="mock-hero-block">
+                    <div class="mock-pill"></div>
+                    <div class="mock-h1"></div>
+                    <div class="mock-h1 short"></div>
+                    <div class="mock-cards-row">
+                      <div></div><div></div><div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-badge">Custom Theme &bull; Zero Builder</span>
+                  <span class="project-domain">tobylex.net</span>
+                </div>
+                <h3>Tobylex</h3>
+                <p>
+                  Fully dynamic WordPress website engineered from scratch without any page builder, powered by custom templates and Advanced Custom Fields.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-row compact">
+                    <span class="tag">Custom Theme</span>
+                    <span class="tag">ACF</span>
+                    <span class="tag">CPT</span>
+                  </div>
+                  <a href="https://tobylex.net/" target="_blank" rel="noopener noreferrer" class="visit-link">
+                    <span>Visit Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="featured" data-delay="80">
+              <div class="browser-preview preview-begen" aria-hidden="true">
+                <div class="preview-chrome">
+                  <span></span><span></span><span></span>
+                  <small>begen.hr</small>
+                </div>
+                <div class="preview-canvas">
+                  <div class="mock-nav"></div>
+                  <div class="mock-split">
+                    <div class="mock-col">
+                      <div class="mock-pill"></div>
+                      <div class="mock-h1"></div>
+                      <div class="mock-h1 short"></div>
+                    </div>
+                    <div class="mock-box"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-badge">Custom Theme &bull; Zero Builder</span>
+                  <span class="project-domain">begen.hr</span>
+                </div>
+                <h3>Begen</h3>
+                <p>
+                  Dynamic WordPress build developed with custom theme architecture, structured ACF fields, and tailored eCommerce/content workflows.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-row compact">
+                    <span class="tag">Custom Theme</span>
+                    <span class="tag">ACF</span>
+                    <span class="tag">WooCommerce</span>
+                  </div>
+                  <a href="https://begen.hr/" target="_blank" rel="noopener noreferrer" class="visit-link">
+                    <span>Visit Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="featured" data-delay="160">
+              <div class="browser-preview preview-perfecta" aria-hidden="true">
+                <div class="preview-chrome">
+                  <span></span><span></span><span></span>
+                  <small>perfecta-travel.com</small>
+                </div>
+                <div class="preview-canvas">
+                  <div class="mock-nav"></div>
+                  <div class="mock-hero-block">
+                    <div class="mock-pill"></div>
+                    <div class="mock-h1"></div>
+                    <div class="mock-grid-2">
+                      <div></div><div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-badge">Custom Theme &bull; Zero Builder</span>
+                  <span class="project-domain">perfecta-travel.com</span>
+                </div>
+                <h3>Perfecta Travel</h3>
+                <p>
+                  Custom-coded travel WordPress platform built without page builders, leveraging Custom Post Types and ACF for flexible itinerary &amp; destination management.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-row compact">
+                    <span class="tag">Custom Theme</span>
+                    <span class="tag">ACF</span>
+                    <span class="tag">Performance</span>
+                  </div>
+                  <a href="https://perfecta-travel.com/" target="_blank" rel="noopener noreferrer" class="visit-link">
+                    <span>Visit Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 17L17 7M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Client Websites Showcase -->
+        <div class="client-group" id="clientGroup">
+          <div class="group-label reveal">
+            <span class="dot-muted" aria-hidden="true"></span>
+            <span>Additional Client &amp; Production Websites (13 Live Projects)</span>
+          </div>
+
+          <div class="client-grid" id="clientGrid">
+            <a class="client-card spotlight-card reveal" href="https://www.bravodesignco.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">01</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>Bravo Design Co.</h4>
+              <span class="client-url">bravodesignco.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://www.cldsl.ca/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">02</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>CLDSL</h4>
+              <span class="client-url">cldsl.ca</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://montrosechildcare.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">03</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>Montrose Childcare</h4>
+              <span class="client-url">montrosechildcare.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://metroplexcoatings.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">04</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>Metroplex Coatings</h4>
+              <span class="client-url">metroplexcoatings.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://egliselapeche.ca/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">05</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>Église La Pêche</h4>
+              <span class="client-url">egliselapeche.ca</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://wostinson.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">06</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>W.O. Stinson</h4>
+              <span class="client-url">wostinson.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://proclickmarketing.com" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">07</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>ProClick Marketing</h4>
+              <span class="client-url">proclickmarketing.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://surexcare.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">08</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>SurexCare</h4>
+              <span class="client-url">surexcare.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://adko.com.au/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">09</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>Adko</h4>
+              <span class="client-url">adko.com.au</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://www.fencemakers.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">10</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>Fencemakers</h4>
+              <span class="client-url">fencemakers.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://winsolutions.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">11</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>WinSolutions</h4>
+              <span class="client-url">winsolutions.com</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://dwater.com.au/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">12</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>DWater</h4>
+              <span class="client-url">dwater.com.au</span>
+            </a>
+
+            <a class="client-card spotlight-card reveal" href="https://foawpb.com/" target="_blank" rel="noopener noreferrer" data-category="client">
+              <div class="client-top">
+                <span class="client-index">13</span>
+                <span class="client-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+              <h4>FOA WPB</h4>
+              <span class="client-url">foawpb.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Career Experience</span>
+          <h2 class="section-title">7+ Years of <span class="serif-accent">Production Delivery</span></h2>
+        </div>
+
+        <div class="experience-card spotlight-card reveal">
+          <div class="exp-header">
+            <div>
+              <span class="exp-period">2019 — Present</span>
+              <h3>WordPress Developer</h3>
+              <p class="exp-company">Rewa Infotech Solutions Pvt. Ltd.</p>
+            </div>
+            <span class="exp-badge">Full-Time &bull; 7+ Years</span>
+          </div>
+
+          <div class="exp-pillars">
+            <div class="exp-group">
+              <h4>Development &amp; Custom Engineering</h4>
+              <ul>
+                <li>Developed and implemented responsive, user-friendly websites using WordPress, HTML5, CSS3, JavaScript, and jQuery.</li>
+                <li>Customized WordPress themes and plugins to meet specific client needs and elevate user experience.</li>
+                <li>Collaborated closely with designers, backend developers, and stakeholders to translate mockups into functional sites.</li>
+              </ul>
+            </div>
+
+            <div class="exp-group">
+              <h4>eCommerce &amp; Visual Builders</h4>
+              <ul>
+                <li>Created modern layouts using Elementor, Divi, Gutenberg, and Avada page builders, as well as zero-builder custom themes.</li>
+                <li>Integrated WooCommerce for full eCommerce functionality, including product setup and payment gateways.</li>
+                <li>Maintained current knowledge of modern web development trends, tooling, and best practices.</li>
+              </ul>
+            </div>
+
+            <div class="exp-group">
+              <h4>Optimization, Accessibility &amp; Operations</h4>
+              <ul>
+                <li>Optimized website performance for speed, technical SEO, scalability, and cross-browser compatibility.</li>
+                <li>Ensured mobile responsiveness and adherence to web accessibility standards across devices.</li>
+                <li>Managed content updates, backups, plugin maintenance, and structured testing &amp; debugging through the WordPress CMS.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic History & Personal Details -->
+    <section class="section" id="education">
+      <div class="container two-col-layout">
+        <!-- Education Timeline -->
+        <div class="reveal">
+          <div class="section-header">
+            <span class="section-kicker">04 / Academic History</span>
+            <h2 class="section-title">Engineering <span class="serif-accent">Foundation</span></h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-year">2012 — 2016</span>
+              <h3>Bachelor of Engineering — Computer Science &amp; Engineering</h3>
+              <p>VNS College of Engineering, Bhopal</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-year">2012</span>
+              <h3>Higher Secondary (12th)</h3>
+              <p>Bal Public H.S. School, Subhash Nagar, Harda</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-year">2010</span>
+              <h3>Secondary (10th)</h3>
+              <p>Krishna Convent H.S. School, Gahal, Harda</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Personal Profile Card -->
+        <div class="reveal" data-delay="120">
+          <div class="section-header">
+            <span class="section-kicker">05 / Personal Dossier</span>
+            <h2 class="section-title">Quick <span class="serif-accent">Details</span></h2>
+          </div>
+
+          <div class="profile-card spotlight-card">
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Full Name</dt>
+                <dd>Padam Chhalotre</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Date of Birth</dt>
+                <dd>Feb 10, 1992</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Father's Name</dt>
+                <dd>Mr. Suresh Chhalotre</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Gender &amp; Status</dt>
+                <dd>Male &bull; Married</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Nationality</dt>
+                <dd>Indian</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Languages</dt>
+                <dd>Hindi, English</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Location</dt>
+                <dd>63 Singapore Green View Premium NX2, Indore, MP</dd>
+              </div>
+            </dl>
+
+            <div class="profile-actions">
+              <button type="button" class="btn btn-primary" id="printBiodataBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                <span>Open / Print Resume PDF</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-shell spotlight-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker">06 / Get In Touch</span>
+            <h2 class="section-title">Let’s build your next <span class="serif-accent">WordPress or Shopify</span> project</h2>
+            <p class="section-subtitle">
+              Looking for a custom WordPress theme, WooCommerce store, Shopify setup, or Figma-to-WordPress conversion? Reach out directly via email or phone.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-method">
+                <span class="method-label">Email Address</span>
+                <div class="method-value-row">
+                  <a href="mailto:padamchhalotre@gmail.com">padamchhalotre@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="padamchhalotre@gmail.com" aria-label="Copy email address">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Phone Numbers</span>
+                <div class="method-value-row">
+                  <a href="tel:+917828517612">+91 78285 17612</a>
+                  <button type="button" class="copy-btn" data-copy="+917828517612" aria-label="Copy primary phone number">Copy</button>
+                </div>
+                <div class="method-value-row">
+                  <a href="tel:+918770871640">+91 87708 71640</a>
+                  <button type="button" class="copy-btn" data-copy="+918770871640" aria-label="Copy secondary phone number">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Address</span>
+                <p class="method-address">63 Singapore Green View Premium NX2, Indore, MP, India</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send a Quick Brief</h3>
+            <p class="form-hint">Prepares a pre-filled email in your mail app or copies your project brief.</p>
+
+            <div class="field-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g., Rahul Sharma" required />
+            </div>
+
+            <div class="field-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="field-group">
+              <label for="projectType">Project Scope</label>
+              <select id="projectType" name="scope">
+                <option value="Custom WordPress Theme (ACF / CPT)">Custom WordPress Theme (ACF / CPT)</option>
+                <option value="WooCommerce / Shopify Store">WooCommerce / Shopify Store</option>
+                <option value="Figma / XD / PDF to WordPress">Figma / XD / PDF to WordPress</option>
+                <option value="Elementor / Divi / Gutenberg Build">Elementor / Divi / Gutenberg Build</option>
+                <option value="Speed, SEO & Maintenance">Speed, SEO &amp; Maintenance</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="projectMessage">Project Details</label>
+              <textarea id="projectMessage" name="message" rows="4" placeholder="Tell me about your website goals, timeline, or design files..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">
+                <span>Compose Email Inquiry</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">PC</span>
+        <div>
+          <strong>Padam Chhalotre</strong>
+          <span>WordPress &amp; Shopify Developer &bull; Indore, MP</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#expertise">Expertise</a>
+        <a href="#work">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Padam Chhalotre. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Printable Resume / Biodata Modal -->
+  <div class="modal-backdrop" id="resumeModal" hidden role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-toolbar no-print">
+        <h2 id="resumeModalTitle">Padam Chhalotre — Printable Resume</h2>
+        <div class="modal-toolbar-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="modalPrintBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print / Save as PDF</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="closeResumeBtn" aria-label="Close resume preview">Close</button>
+        </div>
+      </div>
+
+      <div class="resume-sheet" id="printableResume">
+        <div class="resume-header">
+          <div>
+            <h1>Padam Chhalotre</h1>
+            <p class="resume-role">WORDPRESS DEVELOPER</p>
+          </div>
+          <div class="resume-contact">
+            <p><strong>Phone:</strong> +91 78285 17612, +91 87708 71640</p>
+            <p><strong>Email:</strong> padamchhalotre@gmail.com</p>
+            <p><strong>Address:</strong> 63 Singapore Green View Premium NX2, Indore, MP</p>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h3>Career Objective</h3>
+          <p>
+            WordPress Developer with 7+ years of hands-on experience in designing, customizing, and optimizing WordPress websites for performance and SEO. Experienced with Elementor, Divi, and WooCommerce integration. Skilled in front-end technologies like HTML, CSS, JavaScript, and jQuery, with a strong focus on responsive and accessible design.
+          </p>
+        </div>
+
+        <div class="resume-section">
+          <h3>Work Experience</h3>
+          <div class="resume-job">
+            <div class="resume-job-head">
+              <strong>WordPress Developer | Rewa Infotech Solutions Pvt. Ltd.</strong>
+              <span>2019 — Present</span>
+            </div>
+            <ul>
+              <li>Developed and implemented responsive, user-friendly websites using WordPress, HTML5, CSS3, JavaScript, and jQuery.</li>
+              <li>Customized WordPress themes and plugins to meet client needs and improve user experience.</li>
+              <li>Created modern layouts using Elementor, Divi, Gutenberg, and Avada page builders.</li>
+              <li>Integrated WooCommerce for eCommerce functionality, including product setup and payment gateways.</li>
+              <li>Collaborated with designers, backend developers, and stakeholders to translate mockups into functional websites.</li>
+              <li>Ensured cross-browser compatibility, accessibility, and mobile responsiveness.</li>
+              <li>Optimized website performance for speed, SEO, and scalability.</li>
+              <li>Managed content updates, backups, and plugin maintenance through the WordPress CMS.</li>
+              <li>Conducted testing and debugging to identify and resolve performance and functionality issues.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-two-col">
+          <div class="resume-section">
+            <h3>Technical Skills</h3>
+            <ul>
+              <li>WordPress &amp; Shopify</li>
+              <li>Figma, XD, Adobe Illustrator, PDF to WordPress &amp; Shopify</li>
+              <li>HTML5, CSS3, Bootstrap, JavaScript &amp; jQuery</li>
+              <li>Register CPT and link from ACF / Custom Fields</li>
+              <li>Elementor, Divi, Gutenberg, Avada &amp; WooCommerce</li>
+              <li>Performance optimization, SEO, accessibility &amp; debugging</li>
+            </ul>
+          </div>
+
+          <div class="resume-section">
+            <h3>Academic History</h3>
+            <ul>
+              <li><strong>B.E. — Computer Science &amp; Engineering (2012–2016)</strong><br />VNS College of Engineering, Bhopal</li>
+              <li><strong>Higher Secondary — 12th (2012)</strong><br />Bal Public H.S. School, Subhash Nagar, Harda</li>
+              <li><strong>Secondary — 10th (2010)</strong><br />Krishna Convent H.S. School, Gahal, Harda</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h3>Featured Dynamic Projects (Custom Themes, ACF &amp; WooCommerce — No Page Builders)</h3>
+          <p class="resume-urls">https://tobylex.net/ &bull; https://begen.hr/ &bull; https://perfecta-travel.com/</p>
+          <h4 class="resume-subhead">Additional Live Websites</h4>
+          <p class="resume-urls">
+            bravodesignco.com &bull; cldsl.ca &bull; montrosechildcare.com &bull; metroplexcoatings.com &bull;
+            egliselapeche.ca &bull; wostinson.com &bull; proclickmarketing.com &bull; surexcare.com &bull;
+            adko.com.au &bull; fencemakers.com &bull; winsolutions.com &bull; dwater.com.au &bull; foawpb.com
+          </p>
+        </div>
+
+        <div class="resume-section">
+          <h3>Personal Details</h3>
+          <p class="resume-personal">
+            <strong>DOB:</strong> Feb 10, 1992 &nbsp;|&nbsp;
+            <strong>Gender:</strong> Male &nbsp;|&nbsp;
+            <strong>Father's Name:</strong> Mr. Suresh Chhalotre &nbsp;|&nbsp;
+            <strong>Nationality:</strong> Indian &nbsp;|&nbsp;
+            <strong>Marital Status:</strong> Married &nbsp;|&nbsp;
+            <strong>Languages:</strong> Hindi, English
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
