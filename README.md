@@ -19,9 +19,9 @@ Built with zero-dependency semantic **HTML5**, modern **CSS3** (custom propertie
   - `Cormorant Garamond` for editorial italic accents
   - `Manrope` for UI and body copy
   - `JetBrains Mono` for code snippets, kickers, and technical tags
-- **Interactive Portfolio Showcase (16 Live Websites)**:
-  - Filterable across **All (16)**, **Custom Theme / ACF (3)**, and **Client Sites (13)**
-  - Dedicated browser-frame previews for featured zero-page-builder builds (`tobylex.net`, `begen.hr`, `perfecta-travel.com`)
+- **Interactive Portfolio Showcase (17 Live Websites)**:
+  - Filterable across **All (17)**, **Custom Theme / ACF (3)**, and **Client Sites (14)**
+  - Real captured homepage thumbnail previews inside browser frames with full-size preview modal (`assets/previews/`)
 - **Printable Resume / Biodata Modal**:
   - Built-in CV preview modal with clean `@media print` styling to print or save directly as a PDF
 - **Contact & Quick Actions**:

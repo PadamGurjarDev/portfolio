@@ -225,6 +225,86 @@
   });
 
   /* --------------------------------------------------------------------------
+     Website Homepage Preview Modal
+  -------------------------------------------------------------------------- */
+  const previewModal = document.getElementById("previewModal");
+  const previewModalTitle = document.getElementById("previewModalTitle");
+  const previewModalUrl = document.getElementById("previewModalUrl");
+  const previewModalImg = document.getElementById("previewModalImg");
+  const previewVisitBtn = document.getElementById("previewVisitBtn");
+  const previewCounter = document.getElementById("previewCounter");
+  const previewPrevBtn = document.getElementById("previewPrevBtn");
+  const previewNextBtn = document.getElementById("previewNextBtn");
+  const closePreviewBtn = document.getElementById("closePreviewBtn");
+
+  // Build unique ordered list of captured site previews
+  const previewItems = [];
+  const seenPreviewSrc = new Set();
+  document.querySelectorAll("[data-preview-src]").forEach((el) => {
+    const src = el.dataset.previewSrc;
+    if (src && !seenPreviewSrc.has(src)) {
+      seenPreviewSrc.add(src);
+      previewItems.push({
+        src,
+        title: el.dataset.previewTitle || "Website Preview",
+        url: el.dataset.previewUrl || "#",
+      });
+    }
+  });
+
+  const previewStage = previewModal?.querySelector(".preview-modal-stage");
+  let currentPreviewIndex = 0;
+
+  function renderPreview(index) {
+    if (!previewItems.length || !previewModalImg) return;
+    currentPreviewIndex = (index + previewItems.length) % previewItems.length;
+    const item = previewItems[currentPreviewIndex];
+    previewModalImg.src = item.src;
+    previewModalImg.alt = `${item.title} homepage preview`;
+    if (previewStage) previewStage.scrollTop = 0;
+    if (previewModalTitle) previewModalTitle.textContent = item.title;
+    if (previewModalUrl) previewModalUrl.textContent = item.url.replace(/^https?:\/\//, "");
+    if (previewVisitBtn) previewVisitBtn.href = item.url;
+    if (previewCounter) previewCounter.textContent = `${currentPreviewIndex + 1} / ${previewItems.length}`;
+  }
+
+  function openPreviewBySrc(src) {
+    if (!previewModal) return;
+    const idx = previewItems.findIndex((item) => item.src === src);
+    renderPreview(idx >= 0 ? idx : 0);
+    previewModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    closePreviewBtn?.focus();
+  }
+
+  function closePreviewModal() {
+    if (!previewModal) return;
+    previewModal.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-preview-src]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      openPreviewBySrc(btn.dataset.previewSrc);
+    });
+  });
+
+  previewPrevBtn?.addEventListener("click", () => renderPreview(currentPreviewIndex - 1));
+  previewNextBtn?.addEventListener("click", () => renderPreview(currentPreviewIndex + 1));
+  closePreviewBtn?.addEventListener("click", closePreviewModal);
+
+  previewModal?.addEventListener("click", (e) => {
+    if (e.target === previewModal) closePreviewModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!previewModal || previewModal.hidden) return;
+    if (e.key === "Escape") closePreviewModal();
+    if (e.key === "ArrowLeft") renderPreview(currentPreviewIndex - 1);
+    if (e.key === "ArrowRight") renderPreview(currentPreviewIndex + 1);
+  });
+
+  /* --------------------------------------------------------------------------
      Contact Form -> Mailto Inquiry
   -------------------------------------------------------------------------- */
   const contactForm = document.getElementById("contactForm");
