@@ -37,7 +37,7 @@
   });
 
   const paletteDots = document.querySelectorAll(".palette-dot");
-  const validPalettes = new Set(["cobalt", "emerald", "violet", "coral"]);
+  const validPalettes = new Set(["aurora", "cobalt", "emerald", "coral"]);
 
   function applyPalette(palette) {
     if (!validPalettes.has(palette)) return;
@@ -45,10 +45,10 @@
     paletteDots.forEach((dot) => {
       dot.classList.toggle("active", dot.dataset.palette === palette);
     });
-    localStorage.setItem("pc-portfolio-palette", palette);
+    localStorage.setItem("pc-portfolio-palette-v2", palette);
   }
 
-  const savedPalette = localStorage.getItem("pc-portfolio-palette");
+  const savedPalette = localStorage.getItem("pc-portfolio-palette-v2");
   if (savedPalette && validPalettes.has(savedPalette)) {
     applyPalette(savedPalette);
   }

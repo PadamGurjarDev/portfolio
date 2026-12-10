@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-palette="cobalt">
+<html lang="en" data-theme="dark" data-palette="aurora">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,7 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=6" />
 </head>
 <body>
   <!-- Ambient Background Layers -->
@@ -48,9 +48,9 @@
 
       <div class="nav-actions">
         <div class="palette-picker" role="group" aria-label="Color palette">
-          <button type="button" class="palette-dot active" data-palette="cobalt" title="Cobalt Cyan" aria-label="Cobalt Cyan palette"></button>
+          <button type="button" class="palette-dot active" data-palette="aurora" title="Aurora Violet &amp; Cyan" aria-label="Aurora Violet and Cyan palette"></button>
+          <button type="button" class="palette-dot" data-palette="cobalt" title="Cobalt Cyan" aria-label="Cobalt Cyan palette"></button>
           <button type="button" class="palette-dot" data-palette="emerald" title="Emerald Jade" aria-label="Emerald Jade palette"></button>
-          <button type="button" class="palette-dot" data-palette="violet" title="Royal Violet" aria-label="Royal Violet palette"></button>
           <button type="button" class="palette-dot" data-palette="coral" title="Sunset Coral" aria-label="Sunset Coral palette"></button>
         </div>
 
@@ -955,25 +955,59 @@
 
         <div class="resume-section">
           <h3>Featured Dynamic Projects (Custom Themes, ACF &amp; WooCommerce — No Page Builders)</h3>
-          <p class="resume-urls">https://tobylex.net/ &bull; https://begen.hr/ &bull; https://perfecta-travel.com/</p>
+          <ul class="resume-urls">
+            <li><a href="https://tobylex.net/" target="_blank" rel="noopener noreferrer">https://tobylex.net/</a></li>
+            <li><a href="https://begen.hr/" target="_blank" rel="noopener noreferrer">https://begen.hr/</a></li>
+            <li><a href="https://perfecta-travel.com/" target="_blank" rel="noopener noreferrer">https://perfecta-travel.com/</a></li>
+          </ul>
           <h4 class="resume-subhead">Additional Live Websites</h4>
-          <p class="resume-urls">
-            bravodesignco.com &bull; cldsl.ca &bull; montrosechildcare.com &bull; metroplexcoatings.com &bull;
-            egliselapeche.ca &bull; wostinson.com &bull; proclickmarketing.com &bull; surexcare.com &bull;
-            adko.com.au &bull; fencemakers.com &bull; winsolutions.com &bull; dwater.com.au &bull; foawpb.com
-          </p>
+          <ul class="resume-urls resume-urls-2col">
+            <li><a href="https://www.bravodesignco.com/" target="_blank" rel="noopener noreferrer">https://www.bravodesignco.com/</a></li>
+            <li><a href="https://www.cldsl.ca/" target="_blank" rel="noopener noreferrer">https://www.cldsl.ca/</a></li>
+            <li><a href="https://montrosechildcare.com/" target="_blank" rel="noopener noreferrer">https://montrosechildcare.com/</a></li>
+            <li><a href="https://metroplexcoatings.com/" target="_blank" rel="noopener noreferrer">https://metroplexcoatings.com/</a></li>
+            <li><a href="https://egliselapeche.ca/" target="_blank" rel="noopener noreferrer">https://egliselapeche.ca/</a></li>
+            <li><a href="https://wostinson.com/" target="_blank" rel="noopener noreferrer">https://wostinson.com/</a></li>
+            <li><a href="https://proclickmarketing.com" target="_blank" rel="noopener noreferrer">https://proclickmarketing.com</a></li>
+            <li><a href="https://surexcare.com/" target="_blank" rel="noopener noreferrer">https://surexcare.com/</a></li>
+            <li><a href="https://adko.com.au/" target="_blank" rel="noopener noreferrer">https://adko.com.au/</a></li>
+            <li><a href="https://www.fencemakers.com/" target="_blank" rel="noopener noreferrer">https://www.fencemakers.com/</a></li>
+            <li><a href="https://winsolutions.com/" target="_blank" rel="noopener noreferrer">https://winsolutions.com/</a></li>
+            <li><a href="https://dwater.com.au/" target="_blank" rel="noopener noreferrer">https://dwater.com.au/</a></li>
+            <li><a href="https://foawpb.com/" target="_blank" rel="noopener noreferrer">https://foawpb.com/</a></li>
+          </ul>
         </div>
 
         <div class="resume-section">
           <h3>Personal Details</h3>
-          <p class="resume-personal">
-            <strong>DOB:</strong> Feb 10, 1992 &nbsp;|&nbsp;
-            <strong>Gender:</strong> Male &nbsp;|&nbsp;
-            <strong>Father's Name:</strong> Mr. Suresh Chhalotre &nbsp;|&nbsp;
-            <strong>Nationality:</strong> Indian &nbsp;|&nbsp;
-            <strong>Marital Status:</strong> Married &nbsp;|&nbsp;
-            <strong>Languages:</strong> Hindi, English
-          </p>
+          <table class="resume-personal">
+            <tbody>
+              <tr>
+                <th scope="row">Date of Birth</th>
+                <td>Feb 10, 1992</td>
+              </tr>
+              <tr>
+                <th scope="row">Gender</th>
+                <td>Male</td>
+              </tr>
+              <tr>
+                <th scope="row">Father's Name</th>
+                <td>Mr. Suresh Chhalotre</td>
+              </tr>
+              <tr>
+                <th scope="row">Nationality</th>
+                <td>Indian</td>
+              </tr>
+              <tr>
+                <th scope="row">Marital Status</th>
+                <td>Married</td>
+              </tr>
+              <tr>
+                <th scope="row">Languages Known</th>
+                <td>Hindi, English</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
@@ -982,6 +1016,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
